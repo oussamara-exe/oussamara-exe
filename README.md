@@ -31,9 +31,9 @@ Self-hosted certificate inventory and expiry monitoring for private PKI and mTLS
 
 ## Selected engineering project
 
-### Tikiyatna — Sports event ticketing platform
+### [Tikiyatna — Sports event ticketing platform](https://github.com/oussamara-exe/tikiyatna)
 
-*Academic team project · Private source code*
+*Academic team project · Public documentation · Private source code*
 
 A mobile ticketing platform designed around event discovery, ticket reservations, virtual queues, QR-code ticket validation and real-time notifications.
 
@@ -41,7 +41,7 @@ A mobile ticketing platform designed around event discovery, ticket reservations
 
 **Technical focus:** Distributed service design, API integration, concurrency management, authentication and mobile development.
 
-The repository remains private to respect team contributions and protect project-specific configuration and data.
+[Project documentation](https://github.com/oussamara-exe/tikiyatna) · [Architecture overview](https://github.com/oussamara-exe/tikiyatna/blob/main/docs/architecture.md) · [Private source (authorized access only)](https://github.com/oussamara-exe/Projet_Flutter_TIKIYATNA)
 
 ## Engineering principles
 

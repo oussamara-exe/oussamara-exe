@@ -1,12 +1,12 @@
 <h1 align="center">Software Engineer</h1>
 
 <p align="center">
-  Backend Engineering · Software Architecture · Application Security
+  Backend Engineering · Software Architecture · Application Security · Open Source
 </p>
 
 ---
 
-I am a software engineer with a strong interest in building reliable, maintainable and secure software. I value clean architecture, thoughtful engineering decisions, automated testing and continuous learning.
+Software engineer focused on reliable, maintainable and secure systems, with interests in backend development, distributed architecture and open-source software.
 
 ## Technical focus
 
@@ -36,6 +36,3 @@ Self-hosted certificate inventory and expiry monitoring for private PKI and mTLS
 - Documentation that makes software easier to understand and maintain.
 - Open collaboration, constructive feedback and continuous improvement.
 
----
-
-<p align="center"><em>Build thoughtfully. Keep learning.</em></p>

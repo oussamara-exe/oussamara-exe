@@ -29,6 +29,20 @@ Self-hosted certificate inventory and expiry monitoring for private PKI and mTLS
 
 [Source code](https://github.com/oussamara-exe/certguard) · [Releases](https://github.com/oussamara-exe/certguard/releases) · [Package](https://pypi.org/project/certguard-watch/) · [Contributing](https://github.com/oussamara-exe/certguard/blob/main/CONTRIBUTING.md)
 
+## Selected engineering project
+
+### Tikiyatna — Sports event ticketing platform
+
+*Academic team project · Private source code*
+
+A mobile ticketing platform designed around event discovery, ticket reservations, virtual queues, QR-code ticket validation and real-time notifications.
+
+**Architecture:** Flutter client → API gateway → Spring Boot domain microservices → PostgreSQL and Redis, with WebSocket communication for live updates.
+
+**Technical focus:** Distributed service design, API integration, concurrency management, authentication and mobile development.
+
+The repository remains private to respect team contributions and protect project-specific configuration and data.
+
 ## Engineering principles
 
 - Security and reliability by design.

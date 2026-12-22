@@ -29,6 +29,12 @@ Self-hosted certificate inventory and expiry monitoring for private PKI and mTLS
 
 [Source code](https://github.com/oussamara-exe/certguard) · [Releases](https://github.com/oussamara-exe/certguard/releases) · [Package](https://pypi.org/project/certguard-watch/) · [Contributing](https://github.com/oussamara-exe/certguard/blob/main/CONTRIBUTING.md)
 
+### [CertGuard Action](https://github.com/oussamara-exe/certguard-action)
+
+Companion GitHub Actions integration for automated certificate expiry checks and configurable CI failure policies.
+
+[![CI](https://github.com/oussamara-exe/certguard-action/actions/workflows/ci.yml/badge.svg)](https://github.com/oussamara-exe/certguard-action/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/oussamara-exe/certguard-action)](https://github.com/oussamara-exe/certguard-action/releases) · [Documentation](https://github.com/oussamara-exe/certguard-action) · [v0.1.0](https://github.com/oussamara-exe/certguard-action/releases/tag/v0.1.0)
+
 ## Selected engineering project
 
 ### [Tikiyatna — Sports event ticketing platform](https://github.com/oussamara-exe/tikiyatna)
